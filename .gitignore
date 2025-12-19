@@ -1,0 +1,48 @@
+# Log files
+*.log
+debug.log
+error.log
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ruby specific
+*.gem
+.bundle/
+.ruby-version
+
+# OS generated files
+ehthumbs.db
+Icon?
+._*
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Session files
+*.session
+*.sess
+
+# Cache
+.cache/
+
+# Environment files
+.env
+.env.local
+.env.production
